@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do App</title>
+
+   
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="app-title">To Do App</h1>
+
+
+    <form id="studentForm" class="form">
+      <div class="form-row">
+        <input type="text" placeholder="Task Name" id="taskname" >
+         <input type="text" placeholder="Task Duration" id="tasktime" >
+      </div>
+      <button type="submit" class="btn btn-success">Add New</button>
+    </form>
+<div id="itemsadded"></div>
+  
+    <h2 class="students-title">All Students</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Task Name</th>
+          <th>Task Duration</th>
+          <th>delete task</th>
+           <th>mark task</th>
+        </tr>
+      </thead>
+      <tbody id="studentList">
+      
+      </tbody>
+    </table>
+
+    
+    <button class="btn btn-danger clear-btn" id="newitem">Clear Items</button>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
+
